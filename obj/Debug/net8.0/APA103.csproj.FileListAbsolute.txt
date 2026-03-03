@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\bin\Debug\net8.0\APA103.exe
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\bin\Debug\net8.0\APA103.deps.json
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\bin\Debug\net8.0\APA103.runtimeconfig.json
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\bin\Debug\net8.0\APA103.dll
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\bin\Debug\net8.0\APA103.pdb
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.AssemblyInfo.cs
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.dll
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\refint\APA103.dll
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.pdb
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\APA103.genruntimeconfig.cache
+C:\Users\Classtime.PC_3_506_16\Desktop\APA103\APA103\obj\Debug\net8.0\ref\APA103.dll
